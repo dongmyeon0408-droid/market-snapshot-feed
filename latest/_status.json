@@ -1,72 +1,72 @@
 {
  "schema": "shared-price-status-public-1.0",
- "session": "2026-12-10",
- "generated_at": "2026-12-11T16:26:43Z",
+ "session": "2026-12-11",
+ "generated_at": "2026-12-11T21:54:15Z",
  "tickers": {
   "AAPL": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "MSFT": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "NVDA": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "GOOGL": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "AMZN": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "AVGO": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "META": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "TSLA": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "AMD": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "PLTR": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   },
   "HOOD": {
    "rows": 420,
-   "first": "2025-04-10",
-   "last": "2026-12-10",
+   "first": "2025-04-11",
+   "last": "2026-12-11",
    "has_session": true
   }
  }
