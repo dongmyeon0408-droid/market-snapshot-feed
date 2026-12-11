@@ -1,7 +1,7 @@
 {
  "schema": "shared-price-status-public-1.0",
  "session": "2026-12-10",
- "generated_at": "2026-12-11T12:04:13Z",
+ "generated_at": "2026-12-11T12:07:25Z",
  "tickers": {
   "AAPL": {
    "rows": 420,
